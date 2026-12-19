@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Memória &amp; Cuidado — Curso Completo e Aberto sobre Doença de Alzheimer</title>
+  <meta name="description" content="Curso completo sobre a Doença de Alzheimer: 8 módulos e 24 aulas aprofundadas sobre fisiopatologia, estágios, comunicação empática, segurança no lar e apoio ao cuidador." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Navbar -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#inicio" class="brand">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" fill="none">
+            <circle cx="16" cy="16" r="14" stroke="#D9A441" stroke-width="2"/>
+            <path d="M16 9C12 13 11 18 16 23C21 18 20 13 16 9Z" fill="#D9A441" fill-opacity="0.25" stroke="#D9A441" stroke-width="1.8"/>
+            <circle cx="16" cy="16" r="2.2" fill="#D9A441"/>
+          </svg>
+        </span>
+        <span>Memória &amp; <strong>Cuidado</strong></span>
+      </a>
+
+      <nav class="nav-links" aria-label="Navegação principal">
+        <a href="#sobre">O que é</a>
+        <a href="#estagios">Estágios</a>
+        <a href="#curso">Aulas do Curso</a>
+        <a href="#pilares">Cuidado</a>
+        <a href="#faq">Dúvidas</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#curso" class="btn btn-gold btn-sm">Acessar Aulas</a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#sobre">O que é</a>
+      <a href="#estagios">Estágios</a>
+      <a href="#curso">Aulas do Curso</a>
+      <a href="#pilares">Cuidado</a>
+      <a href="#faq">Dúvidas</a>
+      <a href="#curso" class="btn btn-gold">Acessar Aulas</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero" id="inicio">
+      <canvas id="memoryCanvas" class="hero-canvas" aria-hidden="true"></canvas>
+
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="pill-badge">
+            <span class="dot-gold"></span>
+            Curso Completo Aberto • 8 Módulos e 24 Aulas
+          </div>
+          <h1>
+            Cuidar com <span class="highlight">conhecimento</span> preserva a dignidade, o vínculo e a serenidade.
+          </h1>
+          <p class="hero-subtitle">
+            Uma formação completa e gratuita sobre a Doença de Alzheimer, aberta para leitura imediata sem login ou cadastro. Entenda como o cérebro funciona, aprenda técnicas reais de comunicação, manejo de comportamentos e segurança no lar.
+          </p>
+
+          <div class="hero-cta">
+            <a href="#curso" class="btn btn-gold btn-lg">
+              Começar Módulo 01 agora
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+            </a>
+            <a href="#sobre" class="btn btn-outline-light btn-lg">Entender a doença</a>
+          </div>
+
+          <div class="hero-meta">
+            <div><strong>8 Módulos</strong><span>24 aulas completas</span></div>
+            <div class="sep"></div>
+            <div><strong>Sem Login</strong><span>acesso livre imediato</span></div>
+            <div class="sep"></div>
+            <div><strong>Guia Prático</strong><span>diálogos e rotinas</span></div>
+          </div>
+        </div>
+
+        <div class="hero-card-wrap reveal" data-delay="150">
+          <div class="glass-card main-preview">
+            <span class="preview-tag">Plataforma Aberta de Cuidado</span>
+            <h3>"Mesmo quando a memória dos fatos falha, a memória emocional permanece."</h3>
+            <p>Explore as 24 aulas diretamente nesta página, aprenda o que dizer em momentos difíceis e acompanhe seu progresso salvo automaticamente.</p>
+            <div class="hero-progress-wrap">
+              <div class="hero-progress-labels">
+                <span>Seu avanço no curso</span>
+                <span id="heroProgressPct">0%</span>
+              </div>
+              <div class="hero-progress-bar">
+                <div class="hero-progress-fill" id="heroProgressFill"></div>
+              </div>
+            </div>
+            <div class="preview-pills">
+              <span>Comunicação Empática</span>
+              <span>Casa Segura</span>
+              <span>Apoio ao Cuidador</span>
+            </div>
+          </div>
+
+          <div class="mini-float float-top">
+            <span class="mini-icon">🌿</span>
+            <div>
+              <strong>24 Aulas Completas</strong>
+              <span>Leitura aprofundada</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sobre / Compreensão Profunda -->
+    <section class="section" id="sobre">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Base Científica e Humana</span>
+          <h2>O que é a Doença de Alzheimer e como ela se diferencia do envelhecimento?</h2>
+          <p>Envelhecer não significa desenvolver demência. Compreender o que é normal e o que merece investigação médica traz clareza e acolhimento para toda a família.</p>
+        </div>
+
+        <div class="long-intro reveal">
+          <div class="intro-text">
+            <h3>Demência e Alzheimer são a mesma coisa?</h3>
+            <p>Essa é uma das dúvidas mais frequentes nas famílias. <strong>Demência</strong> é um termo guarda-chuva usado na medicina para descrever um conjunto de sintomas — como perda progressiva de memória, dificuldade de linguagem, raciocínio e realização de tarefas diárias — causados por diferentes condições que afetam o cérebro.</p>
+            <p>A <strong>Doença de Alzheimer</strong> é a <em>causa mais comum</em> de demência no mundo (respondendo por cerca de 60% a 70% dos casos), seguida pela demência vascular, demência por corpos de Lewy e demência frontotemporal. No Alzheimer, ocorre um processo neurodegenerativo lento e contínuo que compromete primeiro as regiões responsáveis por gravar novas memórias, avançando gradualmente para outras áreas cerebrais.</p>
+            <p>Embora a idade seja o principal fator de risco, o Alzheimer <strong>não faz parte do envelhecimento saudável</strong>. Além disso, fatores como controle da pressão arterial, diabetes, saúde cardiovascular, atividade física, audição preservada e vida social ativa ajudam a construir reserva cognitiva e reduzir riscos ao longo da vida.</p>
+          </div>
+          <div class="intro-highlights">
+            <div class="highlight-box">
+              <strong>60% a 70%</strong>
+              <span>Dos casos de demência têm a Doença de Alzheimer como causa principal.</span>
+            </div>
+            <div class="highlight-box">
+              <strong>3 Fases</strong>
+              <span>Inicial (leve), Moderada e Avançada — cada uma com necessidades específicas de cuidado.</span>
+            </div>
+            <div class="highlight-box">
+              <strong>Memória Afetiva</strong>
+              <span>Mesmo em fases avançadas, o cérebro responde ao tom de voz, música e toque acolhedor.</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="compare-grid">
+          <article class="compare-card calm reveal" data-delay="0">
+            <div class="compare-head">
+              <span class="tag-soft">Envelhecimento Saudável</span>
+              <h3>Esquecimentos pontuais e benignos</h3>
+            </div>
+            <ul>
+              <li>Esquecer onde deixou os óculos ou as chaves, mas refazer os passos e lembrar depois</li>
+              <li>Trocar o nome de um conhecido momentaneamente e recordar mais tarde</li>
+              <li>Manter a capacidade de pagar contas, cozinhar receitas conhecidas e cuidar de si</li>
+              <li>Orientar-se normalmente em trajetos e datas importantes quando consultadas</li>
+            </ul>
+          </article>
+
+          <article class="compare-card alert reveal" data-delay="120">
+            <div class="compare-head">
+              <span class="tag-warn">Sinais de Atenção</span>
+              <h3>Possível comprometimento cognitivo</h3>
+            </div>
+            <ul>
+              <li>Repetir a mesma pergunta ou história várias vezes em poucos minutos sem perceber</li>
+              <li>Esquecer eventos recentes importantes, compromissos ou se já almoçou</li>
+              <li>Dificuldade crescente com tarefas habituais (lidar com dinheiro, seguir uma receita)</li>
+              <li>Desorientação no tempo, perder-se em ruas conhecidas ou mudanças bruscas de humor</li>
+            </ul>
+          </article>
+        </div>
+
+        <div class="stats-strip reveal">
+          <div class="stat-item">
+            <span class="stat-val" data-target="8">0</span>
+            <span class="stat-txt">Módulos aprofundados</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-val" data-target="24">0</span>
+            <span class="stat-txt">Aulas completas para ler</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-val" data-target="8">0</span>
+            <span class="stat-txt">Exercícios de cuidado</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-val" data-target="100">0</span>
+            <span class="stat-txt">% livre, sem login</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Estágios Interativos -->
+    <section class="section section-sage" id="estagios">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Jornada da doença</span>
+          <h2>Entendendo os 3 estágios do Alzheimer</h2>
+          <p>Selecione cada fase para ver o que costuma acontecer e como adaptar o cuidado com respeito.</p>
+        </div>
+
+        <div class="stages-widget reveal">
+          <div class="stage-tabs" role="tablist" aria-label="Estágios do Alzheimer">
+            <button class="stage-tab active" role="tab" aria-selected="true" data-stage="inicial">
+              <span class="stage-step">01</span>
+              <span>Fase Inicial (Leve)</span>
+            </button>
+            <button class="stage-tab" role="tab" aria-selected="false" data-stage="moderada">
+              <span class="stage-step">02</span>
+              <span>Fase Moderada</span>
+            </button>
+            <button class="stage-tab" role="tab" aria-selected="false" data-stage="avancada">
+              <span class="stage-step">03</span>
+              <span>Fase Avançada</span>
+            </button>
+          </div>
+
+          <div class="stage-panel" id="stagePanel">
+            <div class="stage-content active" data-panel="inicial">
+              <div class="stage-col">
+                <h4>O que acontece nesta fase</h4>
+                <p>A pessoa preserva autonomia para a maior parte das atividades diárias, mas apresenta falhas na memória recente, repetição de perguntas, dificuldade para encontrar palavras exatas e pequenos deslizes no controle financeiro ou de medicações. Muitas vezes percebe as falhas e pode ficar ansiosa ou mais reclusa.</p>
+              </div>
+              <div class="stage-col">
+                <h4>Como cuidar melhor</h4>
+                <ul>
+                  <li>Organizar calendário grande na parede e caixa organizadora de remédios</li>
+                  <li>Manter autonomia com apoio discreto, sem infantilizar ou assumir tudo</li>
+                  <li>Conversar com respeito sobre planejamento médico, financeiro e jurídico</li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="stage-content" data-panel="moderada">
+              <div class="stage-col">
+                <h4>O que acontece nesta fase</h4>
+                <p>Costuma ser a fase mais longa e desafiadora para familiares. A memória recente fica muito comprometida, pode haver confusão sobre dia/noite, dificuldade para reconhecer alguns familiares ou a própria casa, além de alterações de comportamento como desconfiança, recusa ao banho e agitação no fim da tarde.</p>
+              </div>
+              <div class="stage-col">
+                <h4>Como cuidar melhor</h4>
+                <ul>
+                  <li>Usar validação emocional e redirecionamento em vez de corrigir ou discutir</li>
+                  <li>Adaptar banheiro, cozinha, iluminação e trancas de segurança</li>
+                  <li>Estabelecer rotina previsível com atividades simples e música afetiva</li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="stage-content" data-panel="avancada">
+              <div class="stage-col">
+                <h4>O que acontece nesta fase</h4>
+                <p>A fala torna-se bastante limitada e a pessoa passa a depender de apoio integral para alimentação, higiene, troca de roupas e mobilidade. Podem surgir dificuldades para engolir (disfagia) e maior vulnerabilidade a infecções. O vínculo afetivo e sensorial passa a ser a principal ponte de conexão.</p>
+              </div>
+              <div class="stage-col">
+                <h4>Como cuidar melhor</h4>
+                <ul>
+                  <li>Priorizar conforto físico, toque gentil, voz calma e músicas conhecidas</li>
+                  <li>Cuidar da postura na alimentação e prevenir lesões por pressão na pele</li>
+                  <li>Contar com apoio multiprofissional e dividir tarefas entre familiares</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sala de Aula Completa (8 Módulos x 3 Aulas) -->
+    <section class="section" id="curso">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Curso Completo em 8 Módulos</span>
+          <h2>Sala de Aula Aberta — Explore Todas as Aulas</h2>
+          <p>Escolha um módulo na lista ao lado e leia as 3 aulas aprofundadas de cada etapa.</p>
+        </div>
+
+        <div class="course-tracker reveal">
+          <div class="tracker-info">
+            <strong id="courseProgressText">0 de 8 módulos concluídos</strong>
+            <span>Progresso salvo automaticamente no seu navegador</span>
+          </div>
+          <div class="tracker-bar">
+            <div class="tracker-fill" id="courseProgressFill"></div>
+          </div>
+        </div>
+
+        <div class="course-workspace reveal">
+          <aside class="module-sidebar" aria-label="Lista de módulos do curso">
+            <div class="sidebar-title">Grade do Curso (8 Módulos)</div>
+            <div id="moduleNavList" class="module-nav-list"></div>
+          </aside>
+
+          <div class="lesson-reader" id="lessonReader">
+            <div class="reader-top">
+              <span class="reader-badge" id="readerModuleBadge">Módulo 01</span>
+              <span class="reader-time" id="readerTime">Leitura estimada: 14 min</span>
+            </div>
+            <h3 class="reader-module-title" id="readerModuleTitle">Carregando módulo...</h3>
+
+            <div class="lesson-tabs" id="lessonTabs" role="tablist" aria-label="Aulas do módulo"></div>
+
+            <article class="lesson-article" id="lessonArticle"></article>
+
+            <div class="reader-footer">
+              <div class="reader-nav-btns">
+                <button type="button" class="btn btn-outline-dark btn-sm" id="prevLessonBtn">← Aula anterior</button>
+                <button type="button" class="btn btn-outline-dark btn-sm" id="nextLessonBtn">Próxima aula →</button>
+              </div>
+              <button type="button" class="btn-complete" id="completeModuleBtn">Marcar módulo como concluído</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pilares do Cuidado -->
+    <section class="section section-sage" id="pilares">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Nossa metodologia</span>
+          <h2>Os 3 pilares do cuidado humanizado</h2>
+        </div>
+
+        <div class="pillars-grid">
+          <article class="pillar-card reveal" data-delay="0">
+            <span class="pillar-icon">💛</span>
+            <h3>Afeto antes da correção</h3>
+            <p>Acolher a emoção por trás da fala evita sofrimento desnecessário e preserva a dignidade em qualquer estágio.</p>
+          </article>
+          <article class="pillar-card reveal" data-delay="100">
+            <span class="pillar-icon">🏡</span>
+            <h3>Ambiente previsível</h3>
+            <p>Pequenos ajustes na iluminação, na sinalização visual e nos horários reduzem drasticamente a confusão mental.</p>
+          </article>
+          <article class="pillar-card reveal" data-delay="200">
+            <span class="pillar-icon">🤝</span>
+            <h3>Cuidador fortalecido</h3>
+            <p>Ninguém cuida bem sozinho. Construir rede de apoio e respeitar seus limites protege quem cuida e quem é cuidado.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section" id="faq">
+      <div class="container faq-wrap">
+        <div class="section-head reveal">
+          <span class="eyebrow">Dúvidas frequentes</span>
+          <h2>Perguntas comuns sobre o curso e o Alzheimer</h2>
+        </div>
+
+        <div class="faq-list" id="faqAccordion">
+          <div class="faq-item reveal">
+            <button class="faq-trigger" aria-expanded="false">
+              <span>Preciso fazer login ou cadastro para ler as 24 aulas?</span>
+              <span class="faq-plus">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>Não! O site já abre com todos os 8 módulos e 24 aulas liberados para explorar livremente, sem pedir login, senha ou e-mail.</p>
+            </div>
+          </div>
+
+          <div class="faq-item reveal">
+            <button class="faq-trigger" aria-expanded="false">
+              <span>A Doença de Alzheimer é sempre hereditária?</span>
+              <span class="faq-plus">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>Não. A grande maioria dos casos ocorre após os 65 anos de forma esporádica, sem uma herança genética determinante direta. Apenas uma pequena porcentagem (geralmente de início precoce, antes dos 60 anos) tem forte componente hereditário familiar.</p>
+            </div>
+          </div>
+
+          <div class="faq-item reveal">
+            <button class="faq-trigger" aria-expanded="false">
+              <span>O conteúdo substitui o acompanhamento médico?</span>
+              <span class="faq-plus">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>Não. Este material tem caráter educativo e de apoio ao cuidado diário. Diagnóstico, exames e medicações devem ser sempre conduzidos por médicos especialistas (geriatra, neurologista ou psiquiatra).</p>
+            </div>
+          </div>
+
+          <div class="faq-item reveal">
+            <button class="faq-trigger" aria-expanded="false">
+              <span>Meu progresso nos módulos fica salvo?</span>
+              <span class="faq-plus">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>Sim! Ao marcar um módulo como concluído, o progresso fica salvo automaticamente no navegador do seu aparelho.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="section cta-wrap">
+      <div class="container">
+        <div class="cta-banner reveal">
+          <span class="eyebrow">Cuidado contínuo</span>
+          <h2>Informação e acolhimento transformam a rotina de quem cuida e de quem é cuidado.</h2>
+          <p>Revise os 8 módulos e as 24 aulas sempre que precisar, no seu tempo.</p>
+          <a href="#curso" class="btn btn-gold btn-lg">
+            Ir para a sala de aula
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Memória &amp; Cuidado</strong>
+        <p>Curso aberto e educativo sobre Doença de Alzheimer • Conteúdo informativo, não substitui avaliação médica.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#inicio">Topo</a>
+        <a href="#sobre">O que é</a>
+        <a href="#estagios">Estágios</a>
+        <a href="#curso">Curso</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
